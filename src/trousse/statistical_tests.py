@@ -21,13 +21,10 @@ NA_VALUE = 0
 SUBGROUP_PAIR_COMBINATION_COLUMN = "Subgroup_Pair_Combination"
 
 
-def is_subgroup_populated(
-    subgroup, sample_count_threshold_for_statistics, feature_list
-):
-    # Check if there are enough samples in the subgroup with a Not NaN value  to do statistical tests
-    not_nan_count_per_feature = subgroup[feature_list].notna().sum()
-
-    return not_nan_count_per_feature >= sample_count_threshold_for_statistics
+def is_subgroup_populated(subgroup, sample_count_threshold_for_statistics,
+    feature_list):
+    """TODO: Implement this function"""
+    pass
 
 
 def subgroups_statistical_test(
